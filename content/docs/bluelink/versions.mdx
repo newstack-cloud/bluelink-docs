@@ -3,22 +3,23 @@ title: Bluelink Versions
 description: Overview of Bluelink versions and feature evolution
 ---
 
+<Callout title="Bluelink is paused" type="warning">
+Work on Bluelink stopped in December 2026, before v0 launched. This page is kept as a record of what was planned. See the [project status](/).
+</Callout>
+
 Bluelink is a collection of multiple software components that work together to provide a best-in-class infrastructure management experience. The capabilities available depend on which components are implemented and to what degree.
 
 This section provides an overview of the versioning strategy for Bluelink spanning multiple software components and registry features. The term "Ecosystem" is used to refer to the entire Bluelink project.
 
 ## Version Strategy
 
-### v0 (Current) - Evolving Capabilities
-**Initial Release**: March 1st, 2027
- 
-**Evolution Period**: From March 2027, until v1
+### v0 - Evolving Capabilities
 
-v0 represents the initial release of Bluelink with a full set of capabilities with a core set of plugins that will be continuously expanded. v0 is what Bluelink commits to.
+v0 was to be the initial release of Bluelink, with a core set of plugins that would be expanded over time.
 
-The current v0 release supports managing infrastructure for a subset of AWS services:
+v0 was planned to support managing infrastructure for a subset of AWS services:
 
-#### Current v0 Components (March 2027)
+#### Planned v0 Components
 - **Bluelink CLI**: Full set of commands for validating, change staging, deploying blueprints and managing plugins.
 - **Deploy Engine**: The engine that powers validation, change staging and deployments.
 - **Plugin Framework**: The framework that powers the plugin system, providing an SDK to build Bluelink plugins with Go.
@@ -43,11 +44,7 @@ v1 is the point at which Bluelink's public interfaces become stable: the bluepri
 
 The vision describes what Bluelink could become: infrastructure management with core plugins covering every major cloud provider. It is a direction, not a roadmap of committed features, and it is not tied to a version number or a release date.
 
-What gets built from the vision, and in what order, depends on how v0 is received and on feedback from people using it. Some of what is described here may arrive as part of v0's evolution, some may change shape, and some may not be built at all.
-
-<Callout title="Help shape the vision" type="info">
-If a part of the vision matters to you, or something you need is missing from it, let us know. Feedback from v0 users is what decides which parts of the vision get built.
-</Callout>
+None of the vision was committed to before work stopped.
 
 #### Envisioned Components
 - **Bluelink CLI**: Full set of commands for validating, change staging, deploying blueprints and managing plugins.
@@ -72,6 +69,4 @@ The cloud provider plugins (AWS, Azure, Google Cloud) are shared across both the
 - **Azure** - Coverage of core Azure services
 - **Google Cloud** - Coverage of core Google Cloud services
 
-## Migration Path
 
-Users can start with v0 and gradually adopt new features as they become available. The documentation will be updated to reflect the current state while keeping the vision visible.

@@ -9,7 +9,7 @@ export const metadata = createMetadata({
     template: '%s | Bluelink',
     default: 'Bluelink',
   },
-  description: 'The documentation for Bluelink',
+  description: 'The documentation for Bluelink, an infrastructure as code tool that is paused indefinitely',
   metadataBase: baseUrl,
 });
 
