@@ -19,17 +19,6 @@ export function createMetadata(override: Metadata): Metadata {
             images: '/banner.png',
             ...override.twitter,
         },
-        alternates: {
-            types: {
-                'application/rss+xml': [
-                    {
-                        title: 'Bluelink Blog',
-                        url: 'https://bluelink.dev/blog/rss.xml',
-                    },
-                ],
-            },
-            ...override.alternates,
-        },
     };
 }
 
